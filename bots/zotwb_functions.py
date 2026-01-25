@@ -193,7 +193,8 @@ def import_wikidata_entity(wdid, wbid=False, wd_to_wb={}, process_labels=True, p
     print('Will import ' + wdid + ' from wikidata... to existing wikibase entity: '+str(wbid))
     apiurl = 'https://www.wikidata.org/w/api.php?action=wbgetentities&ids=' + wdid + '&format=json'
     print(apiurl)
-    wdjsonsource = requests.get(url=apiurl, headers={'User-Agent': 'User:DavidL wikibaseintegrator'})
+    wdjsonsource = requests.get(apiurl, headers={"User-Agent": "User:DL2204 david.lindemann@ehu.eus for import into a Wikibase"})
+    # print(wdjsonsource)
     if wdid in wdjsonsource.json()['entities']:
         importentityjson = wdjsonsource.json()['entities'][wdid]
         # print(str(importentityjson))
@@ -247,7 +248,8 @@ def import_wikidata_entity(wdid, wbid=False, wd_to_wb={}, process_labels=True, p
     if process_descriptions:
         for lang in importentityjson['descriptions']:
             if lang in languages_to_consider:
-                if {'lang': lang, 'value': importentityjson['descriptions'][lang]['value']} not in wbentityjson['labels']:
+                # if {'lang': lang, 'value': importentityjson['descriptions'][lang]['value']} not in wbentityjson['descriptions']:
+                if lang in importentityjson['descriptions'] and not lang in wbentityjson['descriptions']:
                     wbentityjson['descriptions'].append(
                         {'lang': lang, 'value': importentityjson['descriptions'][lang]['value']})
     # process claims
@@ -897,17 +899,31 @@ def wikibase_upload(data=[], onlynew=False):
         ## special operations with Zotero tags, use-case specific
         if 'tags' in item['data']:
             for tag in item['data']['tags']:
-                if tag["tag"].startswith(':type '):
+                if tag["tag"].startswith(':type '): # for LexBib project
                     type = tag["tag"].replace(":type ", "")
                     if type == "DictionaryDistribution":
                         pass
                     if type == "Review":
                         statements.append({"prop_nr": "P5", "type": "item", "value": "Q22"})  # in inguma, review
-                if tag["tag"].startswith('oocc:'):
+                if tag["tag"].startswith('oocc:'): # for KM ziterauzi project
                     oocc = tag["tag"].replace("oocc:", "Q")
                     statements.append({"prop_nr": "P88", "type": "item", "value": oocc})
+                if tag["tag"].startswith(':tag'):
+                    tagvalue = re.sub(r":tag *", "", tag["tag"]).strip()
+                    tagvalues = {
+                    "lexical_data": "Q635",
+                    "wikisource": "Q636",
+                    "fair_principles": "Q637",
+                    "glam": "Q850"
+                    }
+                    if tagvalue.lower() in tagvalues:
+                        statements.append({"prop_nr": "P41", "type": "item", "value": tagvalues[tagvalue.lower()]})
+                        print(f"Added tag {tagvalue}: {tagvalues[tagvalue.lower()]}")
+                    else:
+                        print(f"Found tag {tagvalue} but unable to map it.")
+                    time.sleep(3)
                 eneoli_tags = ["WG1", "Task 2.5", "Task 3.1", "Task 3.3", "WG4"]
-                if tag["tag"].strip() in eneoli_tags:
+                if tag["tag"].strip() in eneoli_tags: # for project ENEOLI
                     print(f"Will write eneoli tag: {tag['tag']}")
                     time.sleep(0.2)
                     statements.append({"prop_nr": "P73", "type": "string", "value": tag["tag"].strip()})
