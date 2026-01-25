@@ -221,7 +221,7 @@ def importitem(wdqid, wbqid=False, process_claims=True, classqid=None):
 	
 	apiurl = 'https://www.wikidata.org/w/api.php?action=wbgetentities&ids=' + wdqid + '&format=json'
 	# print(apiurl)
-	wdjsonsource = requests.get(url=apiurl)
+	wdjsonsource = requests.get(url=apiurl, headers={"User-Agent": "User DL2204 david.lindemann@ehu.eus"})
 	if wdqid in wdjsonsource.json()['entities']:
 		importitemjson = wdjsonsource.json()['entities'][wdqid]
 	else:
