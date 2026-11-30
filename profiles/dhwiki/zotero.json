@@ -1325,7 +1325,7 @@
       }
     },
     "dataset": {
-      "bibtypeqid": null,
+      "bibtypeqid": "Q638",
       "fields": {
         "title": {
           "wbprop": "P24"
@@ -1347,11 +1347,11 @@
           "wbprop": "P26"
         },
         "repository": {
-          "wbprop": null,
+          "wbprop": "P31",
           "baseField": "publisher"
         },
         "repositoryLocation": {
-          "wbprop": null,
+          "wbprop": "P33",
           "baseField": "place"
         },
         "format": {
@@ -1366,9 +1366,6 @@
         },
         "url": {
           "wbprop": "P33"
-        },
-        "accessDate": {
-          "wbprop": false
         },
         "archive": {
           "wbprop": null

@@ -39,7 +39,7 @@
       "wdprop": null
     },
     "P8": {
-      "enlabel": "Basque lexicalisation",
+      "enlabel": "Basque term",
       "type": "String",
       "wdprop": null
     },
@@ -64,7 +64,7 @@
       "wdprop": "P1303"
     },
     "P13": {
-      "enlabel": "definition",
+      "enlabel": "Basque definition",
       "type": "String",
       "wdprop": null
     },
@@ -832,8 +832,111 @@
     },
     "P169": {
       "enlabel": "P169",
-      "type": "String",
+      "type": "CommonsMedia",
       "wdprop": "P18"
+    },
+    "P170": {
+      "enlabel": "P170",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P171": {
+      "enlabel": "P171",
+      "type": "String",
+      "wdprop": null
+    },
+    "P172": {
+      "enlabel": "P172",
+      "type": "String",
+      "wdprop": null
+    },
+    "P173": {
+      "enlabel": "P173",
+      "type": "String",
+      "wdprop": null
+    },
+    "P174": {
+      "enlabel": "P174",
+      "type": "String",
+      "wdprop": null
+    },
+    "P175": {
+      "enlabel": "P175",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P176": {
+      "enlabel": "P176",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P177": {
+      "enlabel": "P177",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P178": {
+      "enlabel": "P178",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P179": {
+      "enlabel": "P179",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P180": {
+      "enlabel": "P180",
+      "type": "ExternalId",
+      "wdprop": null,
+      "formatter_url": "https://www.euskaltzaindia.eus/index.php?option=com_xslt&view=frontpage&layout=lth_detail&Itemid=474&search=$1"
+    },
+    "P181": {
+      "enlabel": "P181",
+      "type": "String",
+      "wdprop": null
+    },
+    "P182": {
+      "enlabel": "P182",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P183": {
+      "enlabel": "P183",
+      "type": "Monolingualtext",
+      "wdprop": null
+    },
+    "P184": {
+      "enlabel": "P184",
+      "type": "Monolingualtext",
+      "wdprop": null
+    },
+    "P185": {
+      "enlabel": "P185",
+      "type": "ExternalId",
+      "wdprop": null,
+      "formatter_url": "http://www.wikidata.org/entity/$1"
+    },
+    "P186": {
+      "enlabel": "P186",
+      "type": "String",
+      "wdprop": null
+    },
+    "P187": {
+      "enlabel": "P187",
+      "type": "ExternalId",
+      "wdprop": null,
+      "formatter_url": "https://iate.europa.eu/entry/result/$1"
+    },
+    "P188": {
+      "enlabel": "subject named as (monolingual text)",
+      "type": "Monolingualtext",
+      "wdprop": "P14457"
+    },
+    "P189": {
+      "enlabel": "P189",
+      "type": "WikibaseItem",
+      "wdprop": "P789"
     }
   }
 }

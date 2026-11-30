@@ -1,0 +1,93 @@
+{
+  "filename": "properties.json",
+  "comment": "mapping keys are wikibase properties",
+  "mapping": {
+    "P1": {
+      "enlabel": "Wikidata entity",
+      "type": "ExternalId",
+      "wdprop": null,
+      "formatter_url": "http://www.wikidata.org/entity/$1"
+    },
+    "P2": {
+      "enlabel": "formatter URL",
+      "type": "String",
+      "wdprop": "P1630"
+    },
+    "P3": {
+      "enlabel": "part of",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P4": {
+      "enlabel": "subclass of",
+      "type": "WikibaseItem",
+      "wdprop": "P279"
+    },
+    "P5": {
+      "enlabel": "instance of",
+      "type": "WikibaseItem",
+      "wdprop": "P31"
+    },
+    "P6": {
+      "enlabel": "URI do DLP",
+      "type": "ExternalId",
+      "wdprop": null,
+      "formatter_url": "https://dicionario.acad-ciencias.pt/id/$1"
+    },
+    "P7": {
+      "enlabel": "DLP usage label",
+      "type": "String",
+      "wdprop": null
+    },
+    "P8": {
+      "enlabel": "property range class",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P9": {
+      "enlabel": "domain",
+      "type": "WikibaseItem",
+      "wdprop": "P9488"
+    },
+    "P10": {
+      "enlabel": "register",
+      "type": "WikibaseItem",
+      "wdprop": "P6191"
+    },
+    "P11": {
+      "enlabel": "geographic",
+      "type": "WikibaseItem",
+      "wdprop": "P6084"
+    },
+    "P12": {
+      "enlabel": "source file date",
+      "type": "Time",
+      "wdprop": null
+    },
+    "P13": {
+      "enlabel": "DLP entry status",
+      "type": "String",
+      "wdprop": null
+    },
+    "P14": {
+      "enlabel": "provenance comment",
+      "type": "String",
+      "wdprop": null
+    },
+    "P15": {
+      "enlabel": "grammatical gender",
+      "type": "WikibaseItem",
+      "wdprop": "P5185"
+    },
+    "P16": {
+      "enlabel": "has characteristic",
+      "type": "WikibaseItem",
+      "wdprop": "P1552"
+    },
+    "P17": {
+      "enlabel": "mapping written to Wikidata",
+      "type": "Time",
+      "wdprop": null
+    }
+  }
+}

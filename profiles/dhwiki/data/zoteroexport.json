@@ -1,7 +1,7 @@
 [
   {
-    "key": "QMU4ERJB",
-    "version": 1304,
+    "key": "TB7P84JX",
+    "version": 3518,
     "library": {
       "type": "group",
       "id": 5639268,
@@ -15,28 +15,28 @@
     },
     "links": {
       "self": {
-        "href": "https://api.zotero.org/groups/5639268/items/QMU4ERJB",
+        "href": "https://api.zotero.org/groups/5639268/items/TB7P84JX",
         "type": "application/json"
       },
       "alternate": {
-        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/QMU4ERJB",
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/TB7P84JX",
         "type": "text/html"
       },
       "attachment": {
-        "href": "https://api.zotero.org/groups/5639268/items/GEAVCWNX",
+        "href": "https://api.zotero.org/groups/5639268/items/UN4EEY8V",
         "type": "application/json",
         "attachmentType": "application/pdf",
-        "attachmentSize": 46709969
+        "attachmentSize": 2559494
       }
     },
     "meta": {
       "createdByUser": {
-        "id": 5243408,
-        "username": "olea",
-        "name": "Ismael Olea",
+        "id": 4878951,
+        "username": "CamilloPellizzari",
+        "name": "Camillo Carlo Pellizzari di San Girolamo",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/olea",
+            "href": "https://www.zotero.org/camillopellizzari",
             "type": "text/html"
           }
         }
@@ -52,63 +52,910 @@
           }
         }
       },
-      "creatorSummary": "Gonz\u00e1lez Lezcano et al.",
-      "parsedDate": "2024",
+      "creatorSummary": "Lubiana et al.",
       "numChildren": 2
     },
     "data": {
-      "key": "QMU4ERJB",
-      "version": 1304,
-      "itemType": "book",
-      "title": "Heritage Interpretation: a look from Europe. Handbook of Best Practices",
+      "key": "TB7P84JX",
+      "version": 3518,
+      "itemType": "conferencePaper",
+      "title": "The Wikidata Query Service split and its impact on the scholarly graph",
       "creators": [
         {
-          "creatorType": "editor",
-          "firstName": "Mar\u00eda Elvira",
-          "lastName": "Gonz\u00e1lez Lezcano"
+          "creatorType": "author",
+          "firstName": "Tiago",
+          "lastName": "Lubiana"
         },
         {
-          "creatorType": "editor",
-          "firstName": "Isabel",
-          "lastName": "Luque Ceballos"
+          "creatorType": "author",
+          "firstName": "Lane",
+          "lastName": "Rasberry"
         },
         {
-          "creatorType": "editor",
-          "firstName": "Mar\u00eda Victoria",
-          "lastName": "Madrid D\u00edaz"
-        },
-        {
-          "creatorType": "editor",
-          "firstName": "Maribel",
-          "lastName": "Rodr\u00edguez Ach\u00fategui"
-        },
-        {
-          "creatorType": "editor",
-          "firstName": "\u00c1ngel",
-          "lastName": "Alegre Marco"
+          "creatorType": "author",
+          "firstName": "Daniel",
+          "lastName": "Mietchen"
         }
       ],
       "abstractNote": "",
+      "proceedingsTitle": "Joint proceedings of posters, demos, workshops, and tutorials of the 21st International Conference on Semantic Systems (SEMANTICS 2025)",
+      "conferenceName": "SEMANTiCS Conference 2025",
+      "publisher": "",
+      "place": "",
+      "date": "",
+      "eventPlace": "Vienna",
+      "volume": "",
+      "issue": "",
+      "numberOfVolumes": "",
+      "pages": "",
       "series": "",
       "seriesNumber": "",
-      "volume": "",
-      "numberOfVolumes": "",
-      "edition": "",
-      "place": "",
-      "publisher": "TEHIC",
-      "date": "2024",
-      "numPages": "219",
-      "language": "EN",
+      "DOI": "",
       "ISBN": "",
-      "shortTitle": "",
-      "url": "https://handbook.tehic.eu/files/assets/common/downloads/TEHIC-Handbook_of_best_practices.pdf",
-      "accessDate": "2024-07-11T11:19:38Z",
+      "citationKey": "lubianaWikidataQueryService",
+      "url": "https://ceur-ws.org/Vol-4064/PD-paper3.pdf",
+      "accessDate": "",
+      "ISSN": "-",
       "archive": "",
       "archiveLocation": "",
+      "shortTitle": "",
+      "language": "eng",
       "libraryCatalog": "",
       "callNumber": "",
       "rights": "",
-      "extra": "https://dhwiki.wikibase.cloud/entity/Q259\nCitation Key: lezcanogonzalezmariaelviraetal.HeritageInterpretationLook2024",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1101",
+      "tags": [
+        {
+          "tag": "Bibliodata"
+        },
+        {
+          "tag": "Wikidata"
+        },
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-03T09:24:50Z",
+      "dateModified": "2026-05-19T20:37:20Z"
+    },
+    "wikibase_entity": "Q1101"
+  },
+  {
+    "key": "3J3DUS66",
+    "version": 3517,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/3J3DUS66",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/3J3DUS66",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/XLPVWIII",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2944141
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4878951,
+        "username": "CamilloPellizzari",
+        "name": "Camillo Carlo Pellizzari di San Girolamo",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/camillopellizzari",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Braisher and Fitchett",
+      "parsedDate": "2025-03-20",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "3J3DUS66",
+      "version": 3517,
+      "itemType": "journalArticle",
+      "title": "The New Zealand Thesis Project: Connecting a Nation\u2019s Dissertations Using Wikidata",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Tamsin",
+          "lastName": "Braisher"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Deborah",
+          "lastName": "Fitchett"
+        }
+      ],
+      "abstractNote": "Introduction: Libraries hold large amounts of bibliographic data, with great potential for enrichment with linked open data. The New Zealand Thesis Project explored this potential by uploading thesis metadata records from New Zealand institutional repositories to Wikidata, a collaborative linked data knowledge base.\nDescription of Project: Nine New Zealand tertiary institutions collaborated with four Wikidata experts to upload a combined national dataset of doctoral and master\u2019s theses. Thesis records, including author and advisor names and richly described with main subject statements, were extracted from each repository, combined, and data cleaned before being uploaded to Wikidata. The team then undertook additional data enrichment, round-tripped Wikidata\u2019s QID identifiers back to individual repositories, and used the new records to cite theses on authors\u2019 Wikipedia pages. Wikidata queries and other visualizations were created to demonstrate how connecting the thesis metadata to records for authors, advisors, institutions, and subjects allows new insights into our collections.\nNext Steps: Documentation is being fine-tuned to support future similar projects, and a second combined upload is under discussion to continue growing the New Zealand Thesis Project. There is considerable scope to continue enriching Wikidata records, some of which is already underway by Wikidata volunteers.",
+      "publicationTitle": "Journal of Librarianship and Scholarly Communication",
+      "publisher": "",
+      "place": "",
+      "date": "2025-03-20",
+      "volume": "13",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.31274/jlsc.18295",
+      "citationKey": "braisherNewZealandThesis2025",
+      "url": "https://www.iastatedigitalpress.com/jlsc/article/id/18295/",
+      "accessDate": "2026-05-16T13:50:13Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2162-3309",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "The New Zealand Thesis Project",
+      "language": "eng",
+      "libraryCatalog": "DOI.org (Crossref)",
+      "callNumber": "",
+      "rights": "https://creativecommons.org/licenses/by/4.0",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1106\n",
+      "tags": [
+        {
+          "tag": "Bibliodata"
+        },
+        {
+          "tag": "Wikidata"
+        },
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-16T13:50:13Z",
+      "dateModified": "2026-05-19T20:37:19Z"
+    },
+    "wikibase_entity": "Q1106"
+  },
+  {
+    "key": "N5ZTGVE3",
+    "version": 3516,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/N5ZTGVE3",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/N5ZTGVE3",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/U7A2NBIN",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 86832
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4878951,
+        "username": "CamilloPellizzari",
+        "name": "Camillo Carlo Pellizzari di San Girolamo",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/camillopellizzari",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "von Mering et al.",
+      "parsedDate": "2023-08-21",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "N5ZTGVE3",
+      "version": 3516,
+      "itemType": "journalArticle",
+      "title": "Modelling Research Expeditions in Wikidata: Best Practice for Standardisation and Contextualisation",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Sabine",
+          "lastName": "von Mering"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Paul",
+          "lastName": "Braun"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Robert",
+          "lastName": "Cubey"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Quentin",
+          "lastName": "Groom"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Elspeth",
+          "lastName": "Haston"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Annika",
+          "lastName": "Hendriksen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Rukaya",
+          "lastName": "Johaadien"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Siobhan",
+          "lastName": "Leachman"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Luke",
+          "lastName": "Marsden"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Heimo",
+          "lastName": "Rainer"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Joaquim",
+          "lastName": "Santos"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Dag",
+          "lastName": "Endresen"
+        }
+      ],
+      "abstractNote": "Expeditions and other collecting events are a major source of objects in natural history museums (e.g., Mesibov 2021). Historically, these trips were often transdisciplinary: biological and Earth science specimens were collected at the same time as ethnological or anthropological objects. As a result, specimens and other material gathered during the same expedition, as well as the related data and metadata, are often distributed across multiple institutions. Many expeditions were driven by colonial agendas, aiming to discover new resources to exploit, and their findings were seldom shared with the source countries and local people. Understanding these expeditions illuminates the colonial origins of museum collections, and contributes to recognizing and addressing their impacts (e.g., Das and Lowe 2018, Ashby and Machin 2021).\n            Research expeditions continue to contribute to natural history collections. There is a need to link historical or contemporary research expeditions to other entities, requiring the unambiguous labelling (and persistent identifiers) of such events. Stable identifiers for expeditions plus the sharing of metadata and descriptions in a wide range of languages will facilitate access to scattered information about the event, the institutions housing specimens and objects, the participants and the locations visited, and assist with the linking of distributed material and related research data. However, structured data for scientific expeditions are currently lacking. While identifier systems have been created for many entities over the last few decades, there is no dedicated identifier for research expeditions and similar events. Several studies have shown the importance of people identifiers for linking collection data (e.g., Groom et al. 2022), and we argue the same is true for expeditions.\n            Wikidata is a multilingual community-curated knowledge base containing data structured in a human- and machine-readable format. It allows easy creation, updating and enriching of items on expeditions, and provides stable identifiers for them that can be used in collection management systems. Expeditions can be linked to participants and other agents, regions, localities, objects, archival material, maps, publications, field notebooks, documentary footage and art works resulting from the expeditions, thus making historical information more easily accessible and assisting with the acknowledgment of any imperial or colonial impact that may have resulted from the expedition. Expeditions in Wikidata can be hierarchical, e.g., linking a series of related events or under an umbrella project together providing a machine-readable way to harvest all project data. Wikidata also can provide links between present day countries and historical names for locations (e.g., former colonial names). Expeditions published as Linked Open Data make datasets more FAIR (Findable, Accessible, Interoperable, Reusable), and are also useful in data transcription and validation processes. Visualisation of   itinerary data and travel routes also facilitate data quality checks.\n            An informal working group of people interested in the topic was formed to discuss standards and share best practices and recommendations regarding terminology, data modelling and contextualisation. Building upon previous work (e.g., Bauer et al. 2022, von Mering et al. 2022, Leachman 2023), we aim to work towards the enrichment, linking and standardisation of data about research expeditions. If the Wikidata identifiers of these expeditions and participants are added to the records of the corresponding entities in the collection management system, institutions can link from their own collection metadata to the relations made in Wikidata, including to collections in other institutions. The participants of the expedition can be further linked to specimens gathered during the expedition with the use of tools, such as Bionomia, which can facilitate data round-tripping between these collections and specimen records, the Global Biodiversity Information Facility (GBIF) and Wikidata (Shorthouse 2020). Other initiatives such as the Distributed System of Scientific Collections (DiSSCo) are also interested in incorporating these identifiers as links and annotations.",
+      "publicationTitle": "Biodiversity Information Science and Standards",
+      "publisher": "",
+      "place": "",
+      "date": "2023-08-21",
+      "volume": "7",
+      "issue": "",
+      "section": "",
+      "partNumber": "e111427",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "BISS",
+      "DOI": "10.3897/biss.7.111427",
+      "citationKey": "vonmeringModellingResearchExpeditions2023",
+      "url": "https://biss.pensoft.net/article/111427/",
+      "accessDate": "2026-05-16T13:54:06Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2535-0897",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Modelling Research Expeditions in Wikidata",
+      "language": "eng",
+      "libraryCatalog": "DOI.org (Crossref)",
+      "callNumber": "",
+      "rights": "http://creativecommons.org/licenses/by/4.0/",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1107\n",
+      "tags": [
+        {
+          "tag": "Wikidata"
+        },
+        {
+          "tag": "ontology"
+        },
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-16T13:54:06Z",
+      "dateModified": "2026-05-19T20:37:18Z"
+    },
+    "wikibase_entity": "Q1107"
+  },
+  {
+    "key": "NSQE5SAC",
+    "version": 3436,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/NSQE5SAC",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/NSQE5SAC",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/J8CWSZKA",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 498030
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Pensa et al.",
+      "parsedDate": "2026-01-30",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "NSQE5SAC",
+      "version": 3436,
+      "itemType": "journalArticle",
+      "title": "Empowering Italian GLAMs: A Workflow for Building a Comprehensive Open Dataset of Museums on Wikidata",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Iolanda",
+          "lastName": "Pensa"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Federico",
+          "lastName": "Benvenuti"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Enrico",
+          "lastName": "Bertacchini"
+        }
+      ],
+      "abstractNote": "Wikidata hosts the most comprehensive repository of Italian museums, enriched through the Empowering Italian GLAMs project1 (2022\u20132024). The initiative created 1,304 new items and enhanced more than 6,800 existing items with ISTAT data (2011, 2015, 2017\u20132021), covering visitor numbers, staff, accessibility, facilities, and digital collections. In collaboration with ICOM Italia, records were curated manually, region by region, and linked to GLAM Wiki initiatives. This dataset was used to contact all Italian museums, inviting them to adopt open access policies and to collaborate with Wikimedia projects. It has also served as the foundation for analyses and academic studies, and functions as a tool for monitoring and visualising museum-related data. The dataset continues to be expanded and updated. The same data curation process has been applied to Italian libraries, archives, theatres, and universities. The Empowering Italian GLAMs project has designed and implemented a workflow to enhance GLAM-related data on Wikidata and to foster research and collaboration. The project is currently being replicated in Argentina.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-30T13:47:55+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.477",
+      "citationKey": "pensaEmpoweringItalianGLAMs2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.477",
+      "accessDate": "2026-05-19T20:31:03Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Empowering Italian GLAMs",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1108\n",
+      "tags": [
+        {
+          "tag": "Museum data"
+        },
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:03Z",
+      "dateModified": "2026-05-19T20:34:01Z"
+    },
+    "wikibase_entity": "Q1108"
+  },
+  {
+    "key": "HACIA4K2",
+    "version": 3462,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/HACIA4K2",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/HACIA4K2",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/CFVU5PW2",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 6119567
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Sohmen et al.",
+      "parsedDate": "2026-03-25",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "HACIA4K2",
+      "version": 3462,
+      "itemType": "journalArticle",
+      "title": "Wikidata 4 Open Culture: Lessons Learned from Hands-On Work with Cultural Heritage Data in the Expanded Wikibase Ecosystem",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Lucia",
+          "lastName": "Sohmen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Lozana",
+          "lastName": "Rossenova"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ina",
+          "lastName": "Bl\u00fcmel"
+        }
+      ],
+      "abstractNote": "The Open Science Lab at Technische Informationsbibliothek (TIB) uses Wikidata, and the underlying open-source software Wikibase, for reconciliation and data enrichment across diverse linked open data projects in the humanities and cultural heritage sector. In the context of the Consortium for Cultural Heritage part of the National Infrastructure for Research Data in Germany (NFDI4Culture), TIB develops the dedicated Wikibase4Research service in close collaboration with researchers and museum and library professionals. This paper outlines our hands-on approach towards data reconciliation and enrichment workflows using the Wikibase4Research service, and related tooling ecosystem, including the open source OpenRefine reconciliation service, Wikidata\u2019s SPARQL query service and Wikibase extensions. We discuss the outcomes of data enrichment and federation across three architectural datasets structured in separate Wikibase repositories. We elaborate on the advantages of integrating Wikidata data in humanities projects, such as its breadth of cross-disciplinary data, mappings to authority file identifiers, and access to additional data such as images, geo coordinates, historical dates, and more. We also address typical workflow challenges, such as duplicate data entries, missing data, multiple possible matches, as well as the potential for automation of manual tasks. Lastly, the paper also showcases the capabilities of federated queries and their relevance to different research scenarios.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-03-25T11:09:58+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.440",
+      "citationKey": "sohmenWikidata4Open2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.440",
+      "accessDate": "2026-05-19T20:31:49Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Wikidata 4 Open Culture",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1109\n",
+      "tags": [
+        {
+          "tag": ":tag Wikibase"
+        },
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:49Z",
+      "dateModified": "2026-05-19T20:33:32Z"
+    },
+    "wikibase_entity": "Q1109"
+  },
+  {
+    "key": "EVPGPUSI",
+    "version": 3424,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/EVPGPUSI",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/EVPGPUSI",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/KIQ5CYNQ",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 10451737
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Thiery et al.",
+      "parsedDate": "2026-01-19",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "EVPGPUSI",
+      "version": 3424,
+      "itemType": "journalArticle",
+      "title": "From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Florian",
+          "lastName": "Thiery"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Fiona",
+          "lastName": "Schenk"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Daria",
+          "lastName": "Stefan"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Anne-Karoline",
+          "lastName": "Distel"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Peter A.",
+          "lastName": "Thiery"
+        }
+      ],
+      "abstractNote": "This discussion paper examines how Wikidata and related Wikibase infrastructure can serve as an active integration layer within a Federated Knowledge Graph Ecosystem (FKGE) for the humanities. Using three case studies \u2013 Irish Ogham Stones, Irish Holy Wells, and Campanian Ignimbrite (CI) findspots \u2013 we illustrate how heterogeneous sources can be semantically harmonised and connected across disciplinary boundaries without centralising the underlying datasets. The Ogham case links epigraphic resources from established scholarly corpora and digital editions to Linked Open Data (LOD), Wikidata, and OpenStreetMap, showing how curated reference data can be enriched through community curation while retaining explicit bibliographic provenance via Wikidata references. The Holy Wells case demonstrates citizen-science documentation of vernacular religious heritage, modelled as structured statements in Wikidata and made interoperable through semi-automated mappings to CIDOC CRM. The CI case integrates geoscientific and archaeological evidence through a dedicated fuzzy-sl Wikibase and the Fuzzy Spatial Locations Ontology (FSL-O), enabling the representation of spatial uncertainty, measurement precision, and provenance across domains. Across all three cases, interoperability is achieved through shared identifiers, ontology alignment, and FAIR/FAIR4RS-oriented workflows, supported by open repositories and versioned transformation scripts. The paper argues that Wikidata is best understood not only as a data source but as a semantic and social infrastructure in which modelling conventions, attribution practices, and reuse pathways are negotiated within an open, federated ecosystem.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-19T10:59:45+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.425",
+      "citationKey": "thieryStonesWellsTephra2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.425",
+      "accessDate": "2026-05-19T20:30:44Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "From Stones and Wells to Tephra",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1110\n",
+      "tags": [
+        {
+          "tag": ":tag Wikibase"
+        },
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:30:44Z",
+      "dateModified": "2026-05-19T20:33:32Z"
+    },
+    "wikibase_entity": "Q1110"
+  },
+  {
+    "key": "G59J4CWW",
+    "version": 3414,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/G59J4CWW",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/G59J4CWW",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/89RDVDBR",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1187071
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Wolter",
+      "parsedDate": "2026-01-08",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "G59J4CWW",
+      "version": 3414,
+      "itemType": "journalArticle",
+      "title": "Developing a Data Model for Theatre Productions in a Wikibase Instance: A Case Study Approach",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Vivien",
+          "lastName": "Wolter"
+        }
+      ],
+      "abstractNote": "The ephemeral nature of theatre and its performances present challenges for its digital representation. This article presents a data model developed as part of the master\u2019s thesis Modelling Characteristics of Theatrical Production in Wikidata that captures both structural and scenographic aspects of stage productions. Drawing on Ferdinand von Schirach\u2019s Terror as case studies, a data model was developed that can map productions, costumes, spatial settings, and interactive audience elements. Implemented in a Wikibase instance, it enables complex SPARQL queries on these elements of productions as well as roles, and casts. This approach demonstrates how theatre works can be modelled as Linked Open Data, thus advancing digital research on and about performance and staging.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-08T11:09:03+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.434",
+      "citationKey": "wolterDevelopingDataModel2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.434",
+      "accessDate": "2026-05-19T20:30:24Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Developing a Data Model for Theatre Productions in a Wikibase Instance",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1111\n",
+      "tags": [
+        {
+          "tag": ":tag Wikibase"
+        },
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:30:24Z",
+      "dateModified": "2026-05-19T20:33:32Z"
+    },
+    "wikibase_entity": "Q1111"
+  },
+  {
+    "key": "4Z7638X9",
+    "version": 3460,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/4Z7638X9",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/4Z7638X9",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/MIXY3BZ3",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 4438091
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "La Veglia",
+      "parsedDate": "2026-03-13",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "4Z7638X9",
+      "version": 3460,
+      "itemType": "journalArticle",
+      "title": "The Digital Scholarly Edition of Angelo Poliziano\u2019s Marginal Notes to the Epistle of Sappho to Phaon. Encoding of Multiple Edition Levels and Implementation of Wikidata Items and CTS URNs",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Andrea",
+          "lastName": "La Veglia"
+        }
+      ],
+      "abstractNote": "The paper presents the dataset related to the digital scholarly edition (DSE) of the first part of marginal notes written by Poliziano (1454\u20131494) to the Epistle of Sappho to Phaon of Ovid\u2019s Heroides. The text is encoded according to the Text Encoding Initiative (TEI) XML schemas and the visualization of the DSE uses the Edition Visualization Technology (EVT) software (version 2). The encoding implements references to Linked Open Data (LOD), including Wikidata, and to open corpora via the Canonical Text Service (CTS) protocol. The semantic annotation was carried out by using Transkribus software and a pipeline was developed to generate a consistent TEI encoding, through XSLT stylesheets, which are available in the dataset.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-03-13T12:32:46+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.493",
+      "citationKey": "lavegliaDigitalScholarlyEdition2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.493",
+      "accessDate": "2026-05-19T20:31:40Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1112\n",
       "tags": [
         {
           "tag": "on-wikibase"
@@ -116,9 +963,2400 @@
       ],
       "collections": [],
       "relations": {},
-      "dateAdded": "2024-08-28T10:47:31Z",
-      "dateModified": "2025-05-23T09:55:26Z"
+      "dateAdded": "2026-05-19T20:31:40Z",
+      "dateModified": "2026-05-19T20:32:22Z"
     },
-    "wikibase_entity": "Q259"
+    "wikibase_entity": "Q1112"
+  },
+  {
+    "key": "ZA8UYJ4Q",
+    "version": 3458,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/ZA8UYJ4Q",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/ZA8UYJ4Q",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/GW7NUWRG",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1096540
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Gotham",
+      "parsedDate": "2026-03-09",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "ZA8UYJ4Q",
+      "version": 3458,
+      "itemType": "journalArticle",
+      "title": "Wherever I Lay My Hat is Home?: A Complex Case Study of Crowd-Sourcing, Coordination, and Cross-Platform Integration for Hosting Open Humanities Data",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Mark",
+          "lastName": "Gotham"
+        }
+      ],
+      "abstractNote": "We consider the relative (de-)merits of various platforms for those involved in creating, coordinating, and disseminating open humanities data, including Wikidata. We focus this discussion on the complex case of the \u2018OpenScore\u2019 initiative which creates digital encodings of musical scores under the CC0 licence for all use cases (musical, academic, and more). These corpora have traced a complex journey from crowd-sourcing to a multi-platform offering as they seek to serve those multiple users as effectively and openly as possible. This paper tells the full story of how platform choice interacts with stakeholders and use cases, culminating in the announcement of a new series of bespoke websites at \u2018Four Score and More\u2019.1 We focus on this specific story for depth and detail, and with the conviction that this case has wider significance and lessons for all involved in meaningful development of open data.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-03-09T09:57:08+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.456",
+      "citationKey": "gothamWhereverLayMy2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.456",
+      "accessDate": "2026-05-19T20:31:38Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Wherever I Lay My Hat is Home?",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1113\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:38Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1113"
+  },
+  {
+    "key": "QZK655UQ",
+    "version": 3456,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/QZK655UQ",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/QZK655UQ",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/P9RZMX4P",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1811617
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Rohrbacher and Schrittesser",
+      "parsedDate": "2026-02-27",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "QZK655UQ",
+      "version": 3456,
+      "itemType": "journalArticle",
+      "title": "Bridging the Gaps: Integrating Bibliographic Metadata Into Wikidata for Literary Corpora",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Katrin",
+          "lastName": "Rohrbacher"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "David",
+          "lastName": "Schrittesser"
+        }
+      ],
+      "abstractNote": "This paper presents a case study on enhancing literary-corpus metadata by integrating large-scale bibliographic resources with Wikidata. Digital libraries such as Project Gutenberg or HathiTrust often provide only minimal metadata (e.g., author name and title). For large-scale literary analysis, however, it is crucial to include additional information such as year of publication, author gender, genre, or publisher. Conversely, using Wikidata to enrich existing literary-corpus metadata is challenging, as significant gaps in coverage remain. In this case study, we draw on the metadata of a large literary corpus to address these gaps. We conduct a feasibility analysis to determine how a workflow can be established that integrates metadata from bibliographic catalogues into Wikidata as a step in the digital-humanities pipeline. We explore both procedural approaches and existing software tools and discuss resulting challenges and limitations. Our methods are documented and open-source; the full Python scripts and data processing workflows are publicly available on GitHub.1 The goal is to develop reproducible methods for sharing and improving metadata availability across open platforms.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-02-27T12:07:17+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.483",
+      "citationKey": "rohrbacherBridgingGapsIntegrating2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.483",
+      "accessDate": "2026-05-19T20:31:34Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Bridging the Gaps",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1114\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:34Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1114"
+  },
+  {
+    "key": "XQ8FR4U4",
+    "version": 3454,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/XQ8FR4U4",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/XQ8FR4U4",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/M5L8PRZ4",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2633248
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Kim-Baumann",
+      "parsedDate": "2026-02-26",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "XQ8FR4U4",
+      "version": 3454,
+      "itemType": "journalArticle",
+      "title": "Modelling Temporal Public Transport Systems in Wikidata: A Workflow for Integrating Historical Infrastructure Data",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Noah J.",
+          "lastName": "Kim-Baumann"
+        }
+      ],
+      "abstractNote": "This paper presents a systematic workflow for integrating historical humanities datasets with Wikidata, using Berlin\u2019s Cold War-era public transport network (1946\u20131989) as a case study. Through a three-phase methodology, data documentation with reconciliation, computational domain investigation, and modelling-aware upload planning, we identify fundamental challenges in representing temporal complexity within collaborative knowledge bases. Analysis of collected transport-station records reveals significant gaps in Wikidata\u2019s coverage of non-rail transport modalities, systematic absence of temporal qualifiers on time-varying properties, and incomplete provenance documentation. These findings extend beyond transport history to illuminate broader tensions between historical research requirements and Wikidata\u2019s present-focused design. We propose reusable strategies for representing discontinuous operation periods, geographic uncertainty, and snapshot sources while maintaining compatibility with Wikidata\u2019s community standards and linked open data principles. This workflow demonstrates how digital humanities projects can prepare for contribution to Wikidata as methodologically informed contributors, using systematic investigation to address the platform\u2019s representational limitations for historical phenomena before upload execution.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-02-26T11:26:22+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.458",
+      "citationKey": "kim-baumannModellingTemporalPublic2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.458",
+      "accessDate": "2026-05-19T20:31:32Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Modelling Temporal Public Transport Systems in Wikidata",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1115\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:32Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1115"
+  },
+  {
+    "key": "69XTIFVC",
+    "version": 3452,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/69XTIFVC",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/69XTIFVC",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/CBNBF69R",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2709871
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Sichani et al.",
+      "parsedDate": "2026-02-26",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "69XTIFVC",
+      "version": 3452,
+      "itemType": "journalArticle",
+      "title": "Building Cultural Heritage Data Infrastructures with Wikidata: The Case of the Congruence Engine Data Register",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Anna-Maria",
+          "lastName": "Sichani"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kunika",
+          "lastName": "Kono"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jane",
+          "lastName": "Winters"
+        }
+      ],
+      "abstractNote": "This article presents the development of the Congruence Engine (CE) Data Register, a prototype for a minimum, community-driven infrastructure to support a distributed United Kingdom (UK) national collection. Developed as part of the Arts and Humanities Research Council\u2019s Towards a National Collection programme (2021\u20132025) and led by the Science Museum Group, the CE project aimed to connect industrial heritage collections across museums, archives, and community groups through open, scalable digital tools. Drawing inspiration from Bradford-based participatory research and the concept of the \u201csocial machine\u201d, the CE Data Register leverages Wikibase.Cloud\u2014closely related to and interoperable with Wikidata\u2014to create a transparent, collaborative environment for describing and linking cultural heritage data. Complemented by a custom web application that lowers technical barriers to participation, the register exemplifies how lightweight, open infrastructures such as Wikibase and Wikidata can support sustainable, inclusive cultural heritage research. By emphasizing minimal metadata requirements, interoperability, and strong documentation practices, this prototype demonstrates a practical pathway toward a resilient, community-led digital ecosystem for connecting the UK\u2019s distributed collections.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-02-26T11:19:52+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.448",
+      "citationKey": "sichaniBuildingCulturalHeritage2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.448",
+      "accessDate": "2026-05-19T20:31:29Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Building Cultural Heritage Data Infrastructures with Wikidata",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1116\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:29Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1116"
+  },
+  {
+    "key": "X57NMAWV",
+    "version": 3450,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/X57NMAWV",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/X57NMAWV",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/M98SXTG7",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 3557588
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Shaw et al.",
+      "parsedDate": "2026-02-25",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "X57NMAWV",
+      "version": 3450,
+      "itemType": "journalArticle",
+      "title": "From Websites to Wikidata: Digitising Scotland\u2019s Stories",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Jennifer",
+          "lastName": "Shaw"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Grace",
+          "lastName": "Young"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Mark",
+          "lastName": "Cranston"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sara",
+          "lastName": "Thomas"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kirsty S.",
+          "lastName": "Ross"
+        }
+      ],
+      "abstractNote": "Data connected to our cultural and industrial heritage are often collated by passionate volunteers, typically in the form of blogs and websites. Decades of effort is invested in these sites, which are then vulnerable to data loss due to technical failures, lack/loss of volunteers, or link rot (Chapekis et al., 2024). In collaboration with undergraduate Computer Science students from the University of St Andrews and Wikimedia UK, two unique datasets (created from the websites for Women\u2019s History Scotland1 and Scottish Brick History2) were extracted, cleaned, uploaded to Wikidata, then used to generate creative websites to allow readers to interact with the data. This data paper will explore the pluses and minuses of our approach, and how we would tackle similar datasets in the future.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-02-25T13:13:35+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.471",
+      "citationKey": "shawWebsitesWikidataDigitising2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.471",
+      "accessDate": "2026-05-19T20:31:26Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "From Websites to Wikidata",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1117\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:26Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1117"
+  },
+  {
+    "key": "UJBNG6VW",
+    "version": 3448,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/UJBNG6VW",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/UJBNG6VW",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/NCC8HHIZ",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2316504
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Trognitz et al.",
+      "parsedDate": "2026-02-12",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "UJBNG6VW",
+      "version": 3448,
+      "itemType": "journalArticle",
+      "title": "Wikidata as a Reconciliation Anchor: Curating Data for Long-Term Preservation",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Martina",
+          "lastName": "Trognitz"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Rachel Alyson",
+          "lastName": "Mandell"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Seta",
+          "lastName": "\u0160tuhec"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Julian",
+          "lastName": "Palacz"
+        }
+      ],
+      "abstractNote": "To remain useful, data destined for long-term preservation requires careful metadata curation, enrichment and interlinking with existing Linked Open Data, such as authority files. At the Austrian Centre for Digital Humanities\u2019 digital repository, ARCHE, Wikidata has proven a reliable anchor for finding and identifying missing identifiers for all types of named entities and a valuable source for controlled vocabulary collation. This article presents case studies from ARCHE and three of its aggregators \u2013 Kulturpool, CLARIN, and ARIADNE \u2013 that harvest metadata from ARCHE and include Wikidata in their post-processing workflows. The case studies highlight the advantages of using Wikidata and reflect on weaknesses and when and how data curators can correct, enrich, or add to Wikidata, thereby strengthening repository practice and contributing back to the open community.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-02-12T11:29:47+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.450",
+      "citationKey": "trognitzWikidataReconciliationAnchor2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.450",
+      "accessDate": "2026-05-19T20:31:24Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Wikidata as a Reconciliation Anchor",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1118\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:24Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1118"
+  },
+  {
+    "key": "PEZ98AJV",
+    "version": 3446,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/PEZ98AJV",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/PEZ98AJV",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/R6UR5AK7",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2004578
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Loll",
+      "parsedDate": "2026-02-09",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "PEZ98AJV",
+      "version": 3446,
+      "itemType": "journalArticle",
+      "title": "Open Public Vocational School Data for Germany",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Ines Margarete",
+          "lastName": "Loll"
+        }
+      ],
+      "abstractNote": "Public dual vocational schools in Germany as of 2025 were systematically modelled as individual Wikidata items linked to their offered training occupations and corresponding German occupational codes (KldB). Registries from all 16 federal states were harmonised and enriched with school website information. Each item includes geographical coordinates, training occupations, the person the school is named after (if applicable), multi-campus structures, and external identifiers. A total of 1,442 vocational school items are available on Wikidata and as a curated dataset on Zenodo. The vocational school dataset supports spatial analyses, including commuting patterns and regional coverage of training occupations, and it allows studies on school naming.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-02-09T00:00:00+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.422",
+      "citationKey": "lollOpenPublicVocational2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.422",
+      "accessDate": "2026-05-19T20:31:21Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1119\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:21Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1119"
+  },
+  {
+    "key": "L5QI6TJQ",
+    "version": 3444,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/L5QI6TJQ",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/L5QI6TJQ",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/DDT84EGC",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 4515062
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Rolleri et al.",
+      "parsedDate": "2026-02-04",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "L5QI6TJQ",
+      "version": 3444,
+      "itemType": "journalArticle",
+      "title": "Documenting Italian Libraries on Wikidata: From Local Projects to a Multilayered National Knowledge Graph",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Davide",
+          "lastName": "Rolleri"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Alessandro",
+          "lastName": "Marchetti"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Camillo Carlo Pellizzari",
+          "lastName": "di San Girolamo"
+        }
+      ],
+      "abstractNote": "The representation of Italian libraries in Wikidata has grown through two major data imports. In 2020, under commission from Tuscany region, the Sistema Cultura Toscana dataset was uploaded, raising the number of Italian libraries from fewer than 500 to 1,322 and documenting the methodology of this first large-scale project. A second step followed in 2022 with the addition of 11,239 entries from the ICCU Italian Libraries Database. This process involved merging CC0 datasets, entity alignment, and addressing gaps between the web versions of databases and their dumps. Together, these efforts illustrate both achievements and challenges in enriching Wikidata\u2019s coverage of Italian libraries, specifically highlighting the role of iterative, human-curated workflows in large-scale data imports.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-02-04T10:58:52+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.478",
+      "citationKey": "rolleriDocumentingItalianLibraries2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.478",
+      "accessDate": "2026-05-19T20:31:17Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Documenting Italian Libraries on Wikidata",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1120\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:17Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1120"
+  },
+  {
+    "key": "8EAAXFZQ",
+    "version": 3442,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/8EAAXFZQ",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/8EAAXFZQ",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/6YI487AC",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1541167
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Sorensen et al.",
+      "parsedDate": "2026-02-03",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "8EAAXFZQ",
+      "version": 3442,
+      "itemType": "journalArticle",
+      "title": "Piloting Wikidata as an Authority Identifier: The (In)visible Women Project at the Smithsonian Institution",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Amanda H.",
+          "lastName": "Sorensen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Rachel",
+          "lastName": "Menyuk"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Deborah",
+          "lastName": "Shapiro"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Richard",
+          "lastName": "Naples"
+        }
+      ],
+      "abstractNote": "This data paper documents the American Women\u2019s History Initiative Wikidata Focus List as contributed to by the Smithsonian\u2019s (In)Visible Women project. This focus list features a selection of name records from Smithsonian data sources that document the artistic, philanthropic, and cultural contributions of women. Disambiguating names is an ongoing challenge within pan-Smithsonian datasets, compounded by siloed databases and lacking documentation within external authority identifiers. The name records that appear within this focus list were collected from several Smithsonian units and created using a collaboratively developed data model. Reuse potential includes supporting researchers interested in a particular artist, sitter, donor, etc.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-02-03T12:06:06+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.467",
+      "citationKey": "sorensenPilotingWikidataAuthority2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.467",
+      "accessDate": "2026-05-19T20:31:11Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Piloting Wikidata as an Authority Identifier",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1121\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:11Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1121"
+  },
+  {
+    "key": "JKNSBJM9",
+    "version": 3440,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/JKNSBJM9",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/JKNSBJM9",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/NZSVADEN",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2375884
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Fantoli et al.",
+      "parsedDate": "2026-02-03",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "JKNSBJM9",
+      "version": 3440,
+      "itemType": "journalArticle",
+      "title": "Wikidata as a Knowledge Base for People of the Greco-Roman World",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Margherita",
+          "lastName": "Fantoli"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Valeria Irene",
+          "lastName": "Boano"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Evelien",
+          "lastName": "de Graaf"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Camillo Carlo",
+          "lastName": "Pellizzari di San Girolamo"
+        }
+      ],
+      "abstractNote": "We explore the potential of Wikidata as a knowledge base (KB) for individuals associated with the Greco-Roman world, focusing on both the discoverability of relevant records and the current state of coverage. We develop a SPARQL query that combines multiple parameters to retrieve approximately 30,000 individuals and we propose several strategies to enhance the findability of the records. To assess coverage, we first compare the query results to a random sample of individuals described in the Realencyclop\u00e4die der classischen Altertumswissenschaft (Pauly\u2013Wissowa), and then we evaluate how well Wikidata represents named individuals found in a corpus of ancient Greek and Latin texts.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-02-03T11:56:47+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.457",
+      "citationKey": "fantoliWikidataKnowledgeBase2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.457",
+      "accessDate": "2026-05-19T20:31:08Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1122\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:08Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1122"
+  },
+  {
+    "key": "R5NFYYP9",
+    "version": 3438,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/R5NFYYP9",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/R5NFYYP9",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/FXV5EMW5",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 519003
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Akhlaq et al.",
+      "parsedDate": "2026-02-02",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "R5NFYYP9",
+      "version": 3438,
+      "itemType": "journalArticle",
+      "title": "Making the Labour Visible Behind the Tendaguru Dinosaur Collection Through Wikidata",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Sara",
+          "lastName": "Akhlaq"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ella Innes",
+          "lastName": "Bates"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Marion",
+          "lastName": "Depraetere"
+        }
+      ],
+      "abstractNote": "The German Tendaguru Expedition (GTE) (1909\u20131913) in present-day Tanzania involved the extraction of 225 tons of dinosaur fossils through labour under violent colonial conditions. Following the Majimaji Resistance (1905\u20131907), hundreds of men, women, and children from diverse African ethnic groups were coerced into this work. Yet, in the Tendaguru collection as well as the related archival material at the Museum f\u00fcr Naturkunde Berlin, most of their names and labour remain unrecorded. This research aims to integrate and interlink the identities and labour information that is available into Wikidata, thereby increasing the historical recognition, and access for descendant communities. Additionally, it highlights the challenges of fitting sensitive data as well as non-Western information into a predominantly Western framework. In doing so, the research reflects on the limitations of working with colonial archives through a data-driven approach, and urges for further critical engagement, especially focusing on the labour and land extraction that was perpetrated by the German state and its colonisers. It further highlights the emerging research opportunities that Wikidata could enable in recognising the nature of the labour, and the colonial conditions that shaped the kinds of work carried out during the GTE (1909\u20131913).",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-02-02T09:56:46+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.476",
+      "citationKey": "akhlaqMakingLabourVisible2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.476",
+      "accessDate": "2026-05-19T20:31:05Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1123\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:31:05Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1123"
+  },
+  {
+    "key": "BD9XI3QB",
+    "version": 3434,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/BD9XI3QB",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/BD9XI3QB",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/SMAQXN8I",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1461557
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Chen et al.",
+      "parsedDate": "2026-01-28",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "BD9XI3QB",
+      "version": 3434,
+      "itemType": "journalArticle",
+      "title": "Interoperability as Equity: Collaborative Cultural Heritage Knowledge Graphs as a Tool to Shape Inclusive Ontologies",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Anne Hunnell",
+          "lastName": "Chen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Maxime",
+          "lastName": "Gu\u00e9nette"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Katherine",
+          "lastName": "Thornton"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kenneth",
+          "lastName": "Seals-Nutt"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Eleanor",
+          "lastName": "Martin"
+        }
+      ],
+      "abstractNote": "Drawing from the experience of developing the International [Digital] Dura-Europos Archive (IDEA), this paper draws attention to the need for a collaborative, iterative, and multilingual approach to Linked Open Data (LOD) creation in colonially entangled cultural heritage contexts. We reflect on blind spots in existing LOD creation and curation practices and draw attention to features of the Wikimedia ecosystem that can be leveraged to enable a more equitable and epistemically flexible alternative. We discuss the successful incorporation of external ontologies from the biomedical sciences into Wikidata as an example of multistakeholder coordination that supports data interoperability. The paper closes with a reflection on areas in need of coordinated community action to ensure the interoperability of Wikidata with data standards adopted in other heritage contexts, particularly the CIDOC CRM ontology and its variants, which currently dominate the cultural heritage information management space.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-28T10:35:19+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.463",
+      "citationKey": "chenInteroperabilityEquityCollaborative2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.463",
+      "accessDate": "2026-05-19T20:30:59Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Interoperability as Equity",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1124\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:30:59Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1124"
+  },
+  {
+    "key": "6YHDK45G",
+    "version": 3432,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/6YHDK45G",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/6YHDK45G",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/A2IKKR34",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 12376630
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Mees and Thiery",
+      "parsedDate": "2026-01-27",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "6YHDK45G",
+      "version": 3432,
+      "itemType": "journalArticle",
+      "title": "Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata as a Linking Hub",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Allard W.",
+          "lastName": "Mees"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Florian",
+          "lastName": "Thiery"
+        }
+      ],
+      "abstractNote": "This discussion paper explores the role of Wikidata as a secondary database and linking hub for the Linked Open Samian Ware project, which builds upon the specialised archaeological primary database Samian Research. This resource comprises 250,000 catalogued Roman potters\u2019 stamps found on red slipware from more than 4,000 sites throughout the Roman Empire. This archaeological find category is called Samian Ware within the Anglo-Saxon research tradition, whereas continental European research traditions generally refer to it as terra sigillata. The data is continuously curated by a group of academic researchers and Citizen Science participants from all over Europe. This paper examines the potential and challenges of using Wikidata to broaden the embedding of Citizen Science in the LEIZA (Leibniz-Zentrum f\u00fcr Arch\u00e4ologie) research strategy related to Roman economic history and to enhance data interoperability, visibility, and integration across multiple platforms, drawing on standards such as CIDOC Conceptual Reference Model (CIDOC CRM) and referencing external terminologies like Pleiades and the fuzzy-sl Wikibase. This paper reflects on issues of data modelling, quality assurance, and FAIRification, discussing how Wikidata can support Open Science in archaeology while navigating the complexities of aligning domain-specific data with a global knowledge graph.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-27T12:27:39+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.427",
+      "citationKey": "meesBridgingArchaeologicalSamian2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.427",
+      "accessDate": "2026-05-19T20:30:57Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Bridging Archaeological Samian Ware Data and the Knowledge Graph",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1125\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:30:57Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1125"
+  },
+  {
+    "key": "MFAZZDDS",
+    "version": 3430,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/MFAZZDDS",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/MFAZZDDS",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/NE3TCW66",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 5602004
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Jones",
+      "parsedDate": "2026-01-23",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "MFAZZDDS",
+      "version": 3430,
+      "itemType": "journalArticle",
+      "title": "Visualizing the Linked Manuscript Archive: A Linked Open Data Approach to Analyzing Special Collections Data",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Maisie",
+          "lastName": "Jones"
+        }
+      ],
+      "abstractNote": "Linked Open Data (LOD) has found significant use across several rare book and manuscript (RBM) digital archives in recent decades. LOD methodologies for processing institutional or cross-institutional collections enable practitioners to link objects on both an individual and collections level within a relational semantic knowledge base. LOD approaches to collections metadata also enable representing various organizational and descriptive features of digital manuscripts. In the vein of this work, the Digital Scriptorium (DS), a LOD-based digital pre-modern and early modern manuscript catalog, operates as a cross-institutional repository of RBM objects from over 50 member institutions. DS has applied LOD principles to establish relational metadata and bespoke knowledge base for a cross-institutional manuscript collection. This article represents research born from the LIS Education and Data Science Integrated Network Group (LEADING) Research Fellowship into how implementing LOD in a RBM environment impacts searchability and usability of manuscript data and represents how those data exist within the collection. This work included direct collaborations and mentorship from the University of Pennsylvania Schoenberg Institute for Manuscript Studies DS team. This article discusses the creation, analysis, and visualization of catalog data following the publication of DS\u2019s multi-year LOD redevelopment project.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-23T09:52:42+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.444",
+      "citationKey": "jonesVisualizingLinkedManuscript2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.444",
+      "accessDate": "2026-05-19T20:30:54Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Visualizing the Linked Manuscript Archive",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1126\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:30:54Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1126"
+  },
+  {
+    "key": "MTF9V3LA",
+    "version": 3428,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/MTF9V3LA",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/MTF9V3LA",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/I4R7A3CK",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 635250
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Bemme and Munke",
+      "parsedDate": "2026-01-20",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "MTF9V3LA",
+      "version": 3428,
+      "itemType": "journalArticle",
+      "title": "Call for Edits Nearby: Open Archives Metadata from Saxony",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Jens",
+          "lastName": "Bemme"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Martin",
+          "lastName": "Munke"
+        }
+      ],
+      "abstractNote": "Metadata of German archives in Wikidata has improved massively since winter 2024/25. Users added archive QIDs (the unique identifier for Wikidata items), linked new identifiers, geo data and other information, after we were asking in a call for blog posts, reports, ideas and queries for \u2018Wikidata, Geo Data and Archives\u2019 since January for the web portal \u2018Saxorum\u2019. We discuss perspectives regarding archival institutions in Saxony as well as in geographically adjacent regions, such as neighboring German states, Poland, and Czechia, and their open metadata. We demonstrate that indexing archives in Wikidata can foster cooperation and networking among memory institutions, for which we provide initial examples.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-20T11:45:26+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.430",
+      "citationKey": "bemmeCallEditsNearby2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.430",
+      "accessDate": "2026-05-19T20:30:51Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Call for Edits Nearby",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1127\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:30:51Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1127"
+  },
+  {
+    "key": "M3382MIC",
+    "version": 3426,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/M3382MIC",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/M3382MIC",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/S5UVXZQ8",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2784418
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Munke",
+      "parsedDate": "2026-01-19",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "M3382MIC",
+      "version": 3426,
+      "itemType": "journalArticle",
+      "title": "Modelling Historical Travelling in Wikidata: The Database \u201cDigital Travelogues. Saxony in Travelogues of the Late Middle Ages and Early Modern Times\u201d",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Martin",
+          "lastName": "Munke"
+        }
+      ],
+      "abstractNote": "The paper uses an example from the field of regional historical research to show how datasets can be transferred from proprietary database applications to the open structures of the Wikiverse, where they can be collaboratively edited, curated and reused. The case study examines a bibliography of travel reports on Saxony from the late Middle Ages and the early modern period, which was first published as a journal article in print, then converted into a closed Microsoft Access database, and finally exported semi-automatically to Wikidata. The discussion covers issues of data modelling and reconciliation as well as technical implementation and the creation of digital research applications based on the dataset in Wikidata.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-19T11:13:57+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.437",
+      "citationKey": "munkeModellingHistoricalTravelling2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.437",
+      "accessDate": "2026-05-19T20:30:47Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Modelling Historical Travelling in Wikidata",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1128\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:30:47Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1128"
+  },
+  {
+    "key": "M39FKSC5",
+    "version": 3422,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/M39FKSC5",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/M39FKSC5",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/2YNAV4I8",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1600931
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Bar\u00e1nek",
+      "parsedDate": "2026-01-16",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "M39FKSC5",
+      "version": 3422,
+      "itemType": "journalArticle",
+      "title": "Machine Learning Assisted Conversion of Biographical Records Into Wikidata Triples",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Daniel",
+          "lastName": "Bar\u00e1nek"
+        }
+      ],
+      "abstractNote": "Wikidata is substantially dependent on the outputs of research institutions, notably biographical dictionaries. The present paper examines the extent to which information from biographical dictionaries has already been transferred to Wikidata. Specifically, it focuces on the Biographisches Lexikon zur Geschichte der b\u00f6hmischen L\u00e4nder (BLGBL), a substantial encyclopaedia on the history of Central Europe. In contrast to numerous digitised academic encyclopaedias, until recently, the BLGBL was only available in digital format as scans and lacked Wikidata identifiers, which would have facilitated the monitoring of the flow of information. Consequently, the initial section of the article is dedicated to the methods and procedures that facilitate the conversion of printed information into structured data, thereby enabling subsequent analysis. The development of machine learning models was driven by two primary objectives: firstly, to segment and read individual biographical entries; and secondly, to convert the text of the entries into structured data. According to various metrics, the latter model is approximately 50% reliable. The article therefore also addresses the question of how much further training could improve accuracy. The analysis of the transfer of information into Wikidata highlights the largely untapped potential of the BLGBL, and hypothetically, other undigitised academic encyclopaedias. More than 25% of the BLGBL entries have no corresponding entity on Wikidata, and even existing entities contain significant gaps, missing almost all information about important family members, schools attended, professional careers, organisational memberships, and awards.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-16T12:25:45+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.466",
+      "citationKey": "baranekMachineLearningAssisted2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.466",
+      "accessDate": "2026-05-19T20:30:41Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1129\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:30:41Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1129"
+  },
+  {
+    "key": "YKPR5YPR",
+    "version": 3420,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/YKPR5YPR",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/YKPR5YPR",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/JRLHJQ2T",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 4787086
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Schneider et al.",
+      "parsedDate": "2026-01-16",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "YKPR5YPR",
+      "version": 3420,
+      "itemType": "journalArticle",
+      "title": "Uncovering Biases Through Faceted Image Retrieval: Wikidata as a Data Provider for Art-Historical Research",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Stefanie",
+          "lastName": "Schneider"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Matthias",
+          "lastName": "Springstein"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Julian",
+          "lastName": "Stalter"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Daniel",
+          "lastName": "Ritter"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ralph",
+          "lastName": "Ewerth"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Eric",
+          "lastName": "M\u00fcller-Budack"
+        }
+      ],
+      "abstractNote": "Vision-Language Models (VLMs) are increasingly employed in art-historical research and teaching infrastructures to enhance the discovery of images in large visual collections. Unlike traditional metadata-based systems\u2014where retrieval depends on human-curated textual descriptors\u2014VLM-based approaches enable content-aware searches that directly compare visual structures. However, VLMs also embed culturally situated biases, compressing visual phenomena into opaque statistical representations. For art history, this tension is particularly significant: while VLMs facilitate the detection of visual motifs beyond categorical restrictions, their interpretability and verifiability remain limited compared to metadata-based systems, which integrate centuries of scholarly and contextual expertise. In this paper, we argue that VLM-driven approaches should augment, not replace, metadata-based infrastructures. We present a hybrid retrieval pipeline that integrates VLM-derived embeddings with structured metadata from Wikidata, using faceting mechanisms to organize and navigate multimodal results. By also deriving triplet-based assertions of depicted entities and linking them to existing metadata, our approach enhances both relevance and transparency in art-historical search. Implemented within a retrieval environment, this system exposes cultural and epistemic biases in both datasets and models, contributing to a reflective framework for applying Artificial Intelligence (AI) in the humanities.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-16T12:01:01+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.436",
+      "citationKey": "schneiderUncoveringBiasesFaceted2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.436",
+      "accessDate": "2026-05-19T20:30:38Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Uncovering Biases Through Faceted Image Retrieval",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1130\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:30:38Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1130"
+  },
+  {
+    "key": "EGEUXEQH",
+    "version": 3418,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/EGEUXEQH",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/EGEUXEQH",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/9YEPFJID",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 753456
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Blair",
+      "parsedDate": "2026-01-13",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "EGEUXEQH",
+      "version": 3418,
+      "itemType": "journalArticle",
+      "title": "Linked Data, Fragmented Knowledge: Towards a Digital Quellenkritik of Verrius Flaccus\u2019 Lexicon De uerborum significatu",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Stephen",
+          "lastName": "Blair"
+        }
+      ],
+      "abstractNote": "This article explores the potential of Wikidata to support philological research into ancient lexicography, taking as a case study the Latin lexicographer Verrius Flaccus and his text De uerborum significatu (Q42188615). The lemmatically organized, encapsulated knowledge of ancient lexicographers, with frequent references to identifiable historical people, places, and phenomena as well as frequent citations of lost ancient texts, lends itself particularly well to representation as structured data within the Wikidata knowledge base. A more concerted effort to integrate ancient lexicographers\u2019 findings into Wikidata would improve Wikidata\u2019s coverage of poorly represented humanities topics and explore its potential as a publication venue to reach a multilingual, non-specialist audience. At the same time, linking lexicographical entries thematically with Wikidata concepts would enable new source-critical insights into the composition of ancient lexicographical texts by making the body of ancient scholarship searchable in SPARQL Protocol and RDF Query Language (SPARQL), potentially revealing intertextual correspondences.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-13T10:24:28+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.455",
+      "citationKey": "blairLinkedDataFragmented2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.455",
+      "accessDate": "2026-05-19T20:30:35Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Linked Data, Fragmented Knowledge",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1131\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:30:35Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1131"
+  },
+  {
+    "key": "YXZ8V2H7",
+    "version": 3416,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/YXZ8V2H7",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/YXZ8V2H7",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/KS6BFYK2",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 843651
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Ripoll-Alberola et al.",
+      "parsedDate": "2026-01-12",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "YXZ8V2H7",
+      "version": 3416,
+      "itemType": "journalArticle",
+      "title": "Canons Across Time: Compiling Lists of Ancient Authors with Wikidata",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Luisa",
+          "lastName": "Ripoll-Alberola"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Marin-Marie",
+          "lastName": "Le Bris"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jonas Paul",
+          "lastName": "Fischer"
+        }
+      ],
+      "abstractNote": "Canons are lists. When studying the processes of canon formation, one is therefore inevitably faced with the difficulties of compiling lists. In this paper, we discuss three case studies in which Wikidata was used to elaborate lists of Ancient Greek and Latin authors to trace their presence in different corpora: contemporary academic articles, 20th-century French press, and Early Modern print. Detailing workflows to retrieve, enrich, or reconcile the data available on various databases,1 this contribution illustrates the possibilities and challenges of working with Wikidata when building transferable methodologies for canonisation studies.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-12T11:29:31+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.442",
+      "citationKey": "ripoll-alberolaCanonsTimeCompiling2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.442",
+      "accessDate": "2026-05-19T20:30:31Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Canons Across Time",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1132\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:30:31Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1132"
+  },
+  {
+    "key": "8I43VQVM",
+    "version": 3412,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/8I43VQVM",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/8I43VQVM",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/C6XJ9EBG",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 774050
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 772439,
+        "username": "david_lindemann",
+        "name": "David Lindemann",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/david_lindemann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Mathios et al.",
+      "parsedDate": "2026-01-08",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "8I43VQVM",
+      "version": 3412,
+      "itemType": "journalArticle",
+      "title": "Refining Wikidata\u2019s Bibliographic Domain to Increase Reuse in GLAMs",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Kalliopi",
+          "lastName": "Mathios"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ege Atacan",
+          "lastName": "Do\u011fan"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jeremy",
+          "lastName": "Nelson"
+        }
+      ],
+      "abstractNote": "The Wikidata ontology consists of classes, properties, and subproperties which provide structure to an open and flexible graph-based semantic network. It includes nearly every class in Wikidata, resulting in a large, dynamic ontology. Sourced from concepts written about in Wikipedias across a wide variety of languages, Wikidata is arguably the most reliable openly licensed and actively edited knowledge graph in the world, with growing interest in Wikidata reuse by applications like the Blue Core Graph Toolbox, using Large Language Models (LLMs) with Retrieval-Augmented Generation (RAG) and a vector database created from a sample Library of Congress Bibliographic Framework (BIBFRAME) data to produce more relevant responses for librarians creating and editing Resource Description Framework (RDF) descriptions for library materials. This novel use case highlights the need for more consistent modeling across the Wikidata ontology, and within specific domains of knowledge. The bibliographic domain serves as a case study for surveying the types of ontology issues present in Wikidata. Potential solutions, such as aligning the Wikidata bibliographic domain with the IFLA Library Reference Model (LRM) create pathways to building community consensus and increasing the likelihood of Wikidata reuse within the Galleries, Libraries, Archives, and Museums (GLAM) community.",
+      "publicationTitle": "Journal of Open Humanities Data",
+      "publisher": "",
+      "place": "",
+      "date": "2026-01-08T11:15:06+00:00",
+      "volume": "12",
+      "issue": "1",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.5334/johd.454",
+      "citationKey": "mathiosRefiningWikidatasBibliographic2026",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.454",
+      "accessDate": "2026-05-19T20:26:56Z",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "2059-481X",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "",
+      "language": "en",
+      "libraryCatalog": "openhumanitiesdata.metajnl.com",
+      "callNumber": "",
+      "rights": "",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1133\n",
+      "tags": [
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-19T20:26:56Z",
+      "dateModified": "2026-05-19T20:32:22Z"
+    },
+    "wikibase_entity": "Q1133"
+  },
+  {
+    "key": "QZ65Y6FY",
+    "version": 3402,
+    "library": {
+      "type": "group",
+      "id": 5639268,
+      "name": "DARIAH DHwiki",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/dariah_dhwiki",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5639268/items/QZ65Y6FY",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/dariah_dhwiki/items/QZ65Y6FY",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/5639268/items/H9KW853J",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1036308
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4878951,
+        "username": "CamilloPellizzari",
+        "name": "Camillo Carlo Pellizzari di San Girolamo",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/camillopellizzari",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Cencetti et al.",
+      "parsedDate": "2025-12-30",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "QZ65Y6FY",
+      "version": 3402,
+      "itemType": "journalArticle",
+      "title": "Modellizzazione delle conoscenze: Thesaurus Nuovo soggettario e Wikidata, due strumenti a confronto",
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Elena",
+          "lastName": "Cencetti"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Camillo Carlo",
+          "lastName": "Pellizzari di San Girolamo"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Elisabetta",
+          "lastName": "Viti"
+        }
+      ],
+      "abstractNote": "The paper aims to show the structural and functional similarities and differences between the Nuovo soggettario Thesaurus and the Wikidata knowledge base, providing an overview about their reciprocal interoperability, due to the compliance of both tools with the FAIR principles and RDF standard. As a case study, a group of terms in the Thesaurus relating to photography has been manually reconciled with the corresponding Wikidata items. The reconciliation process involved a review of the meaning and form of the terms and is described in detail with some significant examples. On the basis of this work, some general conclusions are drawn about the possibilities of reciprocal quantitative and qualitative improvement and a few possible future projects are outlined.",
+      "publicationTitle": "AIDAinformazioni",
+      "publisher": "",
+      "place": "",
+      "date": "2025-12-30",
+      "volume": "43",
+      "issue": "3-4",
+      "section": "",
+      "partNumber": "",
+      "partTitle": "",
+      "pages": "325-352",
+      "series": "",
+      "seriesTitle": "",
+      "seriesText": "",
+      "journalAbbreviation": "",
+      "DOI": "10.57574/5965639117",
+      "citationKey": "cencettiModellizzazioneConoscenzeThesaurus2025",
+      "url": "https://www.aidainformazioni.it/index.php/aidainformazioni/article/view/350",
+      "accessDate": "",
+      "PMID": "",
+      "PMCID": "",
+      "ISSN": "1121-0095",
+      "archive": "",
+      "archiveLocation": "",
+      "shortTitle": "Modellizzazione delle conoscenze",
+      "language": "ita",
+      "libraryCatalog": "",
+      "callNumber": "",
+      "rights": "CC-BY-NC-SA",
+      "extra": "https://dhwiki.wikibase.cloud/entity/Q1134\n",
+      "tags": [
+        {
+          "tag": "Wikidata"
+        },
+        {
+          "tag": "controlled vocabulary"
+        },
+        {
+          "tag": "on-wikibase"
+        }
+      ],
+      "collections": [],
+      "relations": {},
+      "dateAdded": "2026-05-17T22:31:10Z",
+      "dateModified": "2026-05-19T08:21:29Z"
+    },
+    "wikibase_entity": "Q1134"
   }
 ]

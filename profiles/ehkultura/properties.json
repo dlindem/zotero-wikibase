@@ -1,0 +1,204 @@
+{
+  "filename": "properties.json",
+  "comment": "mapping keys are wikibase properties",
+  "mapping": {
+    "P1": {
+      "enlabel": "Wikidata entity",
+      "type": "ExternalId",
+      "wdprop": null,
+      "formatter_url": "http://www.wikidata.org/entity/$1"
+    },
+    "P2": {
+      "enlabel": "formatter URL",
+      "type": "String",
+      "wdprop": "P1630"
+    },
+    "P3": {
+      "enlabel": "part of",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P4": {
+      "enlabel": "subclass of",
+      "type": "WikibaseItem",
+      "wdprop": "P279"
+    },
+    "P5": {
+      "enlabel": "instance of",
+      "type": "WikibaseItem",
+      "wdprop": "P31"
+    },
+    "P6": {
+      "enlabel": "Basque Wikipedia page",
+      "type": "ExternalId",
+      "wdprop": null,
+      "formatter_url": "https://eu.wikipedia.org/wiki/$1"
+    },
+    "P7": {
+      "enlabel": "Basque Wikipedia page ID",
+      "type": "ExternalId",
+      "wdprop": null,
+      "formatter_url": "https://eu.wikipedia.org/w/api.php?action=query&export=1&exportnowrap=1&pageids=$1"
+    },
+    "P8": {
+      "enlabel": "retrieved",
+      "type": "Time",
+      "wdprop": null
+    },
+    "P9": {
+      "enlabel": "subcategory of",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P10": {
+      "enlabel": "P10",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P11": {
+      "enlabel": "P11",
+      "type": "String",
+      "wdprop": null
+    },
+    "P12": {
+      "enlabel": "P12",
+      "type": "GlobeCoordinate",
+      "wdprop": null
+    },
+    "P13": {
+      "enlabel": "P13",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P14": {
+      "enlabel": "P14",
+      "type": "String",
+      "wdprop": null
+    },
+    "P15": {
+      "enlabel": "P15",
+      "type": "ExternalId",
+      "wdprop": null,
+      "formatter_url": "https://katalogoa.tabakalera.eus/cgi-bin/koha/opac-authoritiesdetail.pl?authid=$1"
+    },
+    "P16": {
+      "enlabel": "P16",
+      "type": "String",
+      "wdprop": null
+    },
+    "P17": {
+      "enlabel": "P17",
+      "type": "ExternalId",
+      "wdprop": null,
+      "formatter_url": "http://viaf.org/viaf/$1"
+    },
+    "P18": {
+      "enlabel": "P18",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P19": {
+      "enlabel": "P19",
+      "type": "String",
+      "wdprop": null
+    },
+    "P20": {
+      "enlabel": "P20",
+      "type": "String",
+      "wdprop": null
+    },
+    "P21": {
+      "enlabel": "P21",
+      "type": "ExternalId",
+      "wdprop": null,
+      "formatter_url": "https://catalogo.sanchoelsabio.eus/Authority/Record?id=$1"
+    },
+    "P22": {
+      "enlabel": "P22",
+      "type": "String",
+      "wdprop": null
+    },
+    "P23": {
+      "enlabel": "P23",
+      "type": "String",
+      "wdprop": null
+    },
+    "P24": {
+      "enlabel": "P24",
+      "type": "String",
+      "wdprop": null
+    },
+    "P25": {
+      "enlabel": "P25",
+      "type": "String",
+      "wdprop": null
+    },
+    "P26": {
+      "enlabel": "P26",
+      "type": "Time",
+      "wdprop": null
+    },
+    "P27": {
+      "enlabel": "P27",
+      "type": "String",
+      "wdprop": null
+    },
+    "P28": {
+      "enlabel": "P28",
+      "type": "String",
+      "wdprop": null
+    },
+    "P29": {
+      "enlabel": "P29",
+      "type": "WikibaseItem",
+      "wdprop": null
+    },
+    "P30": {
+      "enlabel": "P30",
+      "type": "ExternalId",
+      "wdprop": "P345",
+      "formatter_url": "https://www.imdb.com/title/$1/"
+    },
+    "P31": {
+      "enlabel": "P31",
+      "type": "ExternalId",
+      "wdprop": "P4947",
+      "formatter_url": "https://www.themoviedb.org/movie/$1"
+    },
+    "P32": {
+      "enlabel": "director",
+      "type": "WikibaseItem",
+      "wdprop": "P57"
+    },
+    "P33": {
+      "enlabel": "P33",
+      "type": "String",
+      "wdprop": null
+    },
+    "P34": {
+      "enlabel": "P34",
+      "type": "String",
+      "wdprop": null
+    },
+    "P35": {
+      "enlabel": "P35",
+      "type": "String",
+      "wdprop": "P772"
+    },
+    "P36": {
+      "enlabel": "P36",
+      "type": "WikibaseItem",
+      "wdprop": "P131"
+    },
+    "P37": {
+      "enlabel": "P37",
+      "type": "String",
+      "wdprop": null
+    },
+    "P38": {
+      "enlabel": "P38",
+      "type": "WikibaseItem",
+      "wdprop": "P136"
+    }
+  }
+}

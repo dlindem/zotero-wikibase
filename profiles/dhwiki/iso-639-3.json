@@ -1029,7 +1029,7 @@
       "iso1": "fr",
       "wikilang": "fr",
       "wdqid": "Q150",
-      "wbqid": null
+      "wbqid": "Q199"
     },
     "frc": {
       "enlabel": "Louisiana French",
@@ -1890,7 +1890,7 @@
       "iso1": "la",
       "wikilang": "la",
       "wdqid": "Q397",
-      "wbqid": null
+      "wbqid": "Q873"
     },
     "lav": {
       "enlabel": "Latvian",
@@ -2856,7 +2856,7 @@
       "iso1": "ru",
       "wikilang": "ru",
       "wdqid": "Q7737",
-      "wbqid": null
+      "wbqid": "Q892"
     },
     "rwr": {
       "enlabel": "Marwari",
